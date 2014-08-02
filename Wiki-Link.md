@@ -1,1 +1,0 @@
-http://wiki.garrysmod.com/page/Main_Page
