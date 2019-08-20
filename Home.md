@@ -3,6 +3,6 @@ This repo consists of all Lua, text, and config extensions for the game. Binary 
 
 ### Related Links
 * [Garry's Mod Wiki](http://wiki.garrysmod.com/page/Main_Page)
-* [Next Update Thread](https://facepunch.com/showthread.php?t=1560743)
+* [Garry's Mod Discord Server](https://discord.gg/gmod)
 * [Garry's Mod Issues](https://github.com/Facepunch/garrysmod-issues)
 * [Garry's Mod Requests](https://github.com/Facepunch/garrysmod-requests)
